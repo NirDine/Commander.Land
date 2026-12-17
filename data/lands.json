@@ -1,7 +1,7 @@
 {
   "object": "list",
   "total_cards": 1203,
-  "version": "11.91",
+  "version": "11.92",
   "data": [
     {
       "object": "card",
@@ -176,7 +176,7 @@
       ],
       "edhrec_rank": 12749,
       "prices": {
-        "usd": "0.22",
+        "usd": "0.23",
         "usd_foil": "0.28",
         "usd_etched": null,
         "eur": "0.07",
@@ -214,7 +214,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "7.24"
+        "usd": "7.22"
       }
     },
     {
@@ -352,7 +352,7 @@
       "edhrec_rank": 3171,
       "properties": [],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.32"
       }
     },
     {
@@ -434,7 +434,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "4.59"
+        "usd": "4.64"
       }
     },
     {
@@ -519,7 +519,7 @@
       "edhrec_rank": 603,
       "properties": [],
       "prices": {
-        "usd": "0.50"
+        "usd": "0.51"
       }
     },
     {
@@ -559,7 +559,7 @@
       "edhrec_rank": 2297,
       "properties": [],
       "prices": {
-        "usd": "0.39"
+        "usd": "0.40"
       }
     },
     {
@@ -602,7 +602,7 @@
       "edhrec_rank": 1445,
       "properties": [],
       "prices": {
-        "usd": "8.25"
+        "usd": "8.43"
       }
     },
     {
@@ -649,7 +649,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "23.33"
+        "usd": "23.55"
       }
     },
     {
@@ -861,7 +861,7 @@
       "edhrec_rank": 967,
       "properties": [],
       "prices": {
-        "usd": "26.79"
+        "usd": "26.80"
       }
     },
     {
@@ -890,7 +890,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "1.10"
+        "usd": "1.08"
       }
     },
     {
@@ -923,7 +923,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.23"
       }
     },
     {
@@ -1043,7 +1043,7 @@
       "edhrec_rank": 13144,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.22"
       }
     },
     {
@@ -1241,7 +1241,7 @@
       "edhrec_rank": 2276,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.29"
       }
     },
     {
@@ -1464,7 +1464,7 @@
       "edhrec_rank": 70,
       "properties": [],
       "prices": {
-        "usd": "129.82"
+        "usd": "129.67"
       }
     },
     {
@@ -1546,7 +1546,7 @@
       ],
       "edhrec_rank": 20908,
       "prices": {
-        "usd": "0.24",
+        "usd": "0.22",
         "usd_foil": "0.29",
         "usd_etched": null,
         "eur": "0.09",
@@ -1594,7 +1594,7 @@
       "edhrec_rank": 3932,
       "properties": [],
       "prices": {
-        "usd": "2.26"
+        "usd": "2.21"
       }
     },
     {
@@ -1874,7 +1874,7 @@
       "edhrec_rank": 932,
       "properties": [],
       "prices": {
-        "usd": "1.35"
+        "usd": "1.64"
       }
     },
     {
@@ -1968,7 +1968,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.33"
       }
     },
     {
@@ -2049,7 +2049,7 @@
       "edhrec_rank": 373,
       "properties": [],
       "prices": {
-        "usd": "10.14"
+        "usd": "10.11"
       }
     },
     {
@@ -2123,7 +2123,7 @@
       "edhrec_rank": 3947,
       "properties": [],
       "prices": {
-        "usd": "1.84"
+        "usd": "1.87"
       }
     },
     {
@@ -2167,7 +2167,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "1.92"
+        "usd": "1.80"
       }
     },
     {
@@ -2206,7 +2206,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "32.12"
+        "usd": "32.18"
       }
     },
     {
@@ -2244,7 +2244,7 @@
       ],
       "edhrec_rank": 21874,
       "prices": {
-        "usd": "0.25",
+        "usd": "0.23",
         "usd_foil": "0.34",
         "usd_etched": null,
         "eur": "0.15",
@@ -2280,7 +2280,7 @@
       ],
       "edhrec_rank": 11795,
       "prices": {
-        "usd": "0.16",
+        "usd": "0.17",
         "usd_foil": "0.38",
         "usd_etched": null,
         "eur": "0.13",
@@ -2410,7 +2410,7 @@
       ],
       "edhrec_rank": 11894,
       "prices": {
-        "usd": "0.21",
+        "usd": "0.20",
         "usd_foil": "0.25",
         "usd_etched": null,
         "eur": "0.09",
@@ -2449,7 +2449,7 @@
       ],
       "edhrec_rank": 6226,
       "prices": {
-        "usd": "0.22",
+        "usd": "0.23",
         "usd_foil": "0.24",
         "usd_etched": null,
         "eur": "0.04",
@@ -2518,7 +2518,7 @@
       "edhrec_rank": 3688,
       "properties": [],
       "prices": {
-        "usd": "0.20"
+        "usd": "0.21"
       }
     },
     {
@@ -2656,7 +2656,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.32"
       }
     },
     {
@@ -2735,7 +2735,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "5.24"
+        "usd": "5.26"
       }
     },
     {
@@ -2774,7 +2774,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "1.33"
+        "usd": "1.35"
       }
     },
     {
@@ -2855,7 +2855,7 @@
       ],
       "edhrec_rank": 20779,
       "prices": {
-        "usd": "0.23",
+        "usd": "0.25",
         "usd_foil": "0.28",
         "usd_etched": null,
         "eur": "0.10",
@@ -2932,7 +2932,7 @@
       "edhrec_rank": 321,
       "properties": [],
       "prices": {
-        "usd": "6.89"
+        "usd": "6.78"
       }
     },
     {
@@ -3054,7 +3054,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "3.57"
+        "usd": "3.54"
       }
     },
     {
@@ -3097,7 +3097,7 @@
       "edhrec_rank": 17875,
       "properties": [],
       "prices": {
-        "usd": "7.30"
+        "usd": "6.90"
       }
     },
     {
@@ -3263,7 +3263,7 @@
       "edhrec_rank": 1767,
       "properties": [],
       "prices": {
-        "usd": "1.33"
+        "usd": "1.47"
       }
     },
     {
@@ -3379,7 +3379,7 @@
       "edhrec_rank": 1165,
       "properties": [],
       "prices": {
-        "usd": "4.88"
+        "usd": "4.86"
       }
     },
     {
@@ -3577,7 +3577,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.31"
       }
     },
     {
@@ -3624,7 +3624,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "8.13"
+        "usd": "8.06"
       }
     },
     {
@@ -3936,7 +3936,7 @@
       ],
       "edhrec_rank": 11901,
       "prices": {
-        "usd": "0.21",
+        "usd": "0.20",
         "usd_foil": "0.38",
         "usd_etched": null,
         "eur": "0.13",
@@ -4245,7 +4245,7 @@
       "edhrec_rank": 500,
       "properties": [],
       "prices": {
-        "usd": "12.43"
+        "usd": "12.55"
       }
     },
     {
@@ -4290,7 +4290,7 @@
       "edhrec_rank": 722,
       "properties": [],
       "prices": {
-        "usd": "8.61"
+        "usd": "8.60"
       }
     },
     {
@@ -5119,7 +5119,7 @@
       "edhrec_rank": 627,
       "properties": [],
       "prices": {
-        "usd": "1.36"
+        "usd": "1.41"
       }
     },
     {
@@ -5152,7 +5152,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.24"
       }
     },
     {
@@ -5235,7 +5235,7 @@
       "edhrec_rank": 515,
       "properties": [],
       "prices": {
-        "usd": "0.50"
+        "usd": "0.46"
       }
     },
     {
@@ -5421,7 +5421,7 @@
       "edhrec_rank": 78,
       "properties": [],
       "prices": {
-        "usd": "51.33"
+        "usd": "52.26"
       }
     },
     {
@@ -5508,7 +5508,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.25"
       }
     },
     {
@@ -5555,7 +5555,7 @@
         "fast-land"
       ],
       "prices": {
-        "usd": "1.65"
+        "usd": "1.66"
       }
     },
     {
@@ -5646,7 +5646,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.22"
       }
     },
     {
@@ -6002,7 +6002,7 @@
       "edhrec_rank": 670,
       "properties": [],
       "prices": {
-        "usd": "0.97"
+        "usd": "0.92"
       }
     },
     {
@@ -6072,7 +6072,7 @@
       "edhrec_rank": 834,
       "properties": [],
       "prices": {
-        "usd": "4.65"
+        "usd": "4.67"
       }
     },
     {
@@ -6117,7 +6117,7 @@
       "edhrec_rank": 3722,
       "properties": [],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.26"
       }
     },
     {
@@ -6156,7 +6156,7 @@
       "edhrec_rank": 1358,
       "properties": [],
       "prices": {
-        "usd": "0.41"
+        "usd": "0.38"
       }
     },
     {
@@ -6204,7 +6204,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.27"
       }
     },
     {
@@ -6251,7 +6251,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "16.15"
+        "usd": "16.30"
       }
     },
     {
@@ -6339,7 +6339,7 @@
       "edhrec_rank": 192,
       "properties": [],
       "prices": {
-        "usd": "0.39"
+        "usd": "0.37"
       }
     },
     {
@@ -6472,7 +6472,7 @@
       "edhrec_rank": 965,
       "properties": [],
       "prices": {
-        "usd": "14.39"
+        "usd": "14.43"
       }
     },
     {
@@ -6557,7 +6557,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "9.45"
+        "usd": "9.53"
       }
     },
     {
@@ -6795,7 +6795,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.27"
       }
     },
     {
@@ -6877,7 +6877,7 @@
       ],
       "edhrec_rank": 20554,
       "prices": {
-        "usd": "0.26",
+        "usd": "0.27",
         "usd_foil": "0.28",
         "usd_etched": null,
         "eur": "0.10",
@@ -7039,7 +7039,7 @@
       "edhrec_rank": 733,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.32"
       }
     },
     {
@@ -7069,7 +7069,7 @@
       ],
       "edhrec_rank": 7083,
       "prices": {
-        "usd": "0.75",
+        "usd": "0.72",
         "usd_foil": "1.43",
         "usd_etched": null,
         "eur": "1.37",
@@ -7121,7 +7121,7 @@
       "edhrec_rank": 1114,
       "properties": [],
       "prices": {
-        "usd": "0.40"
+        "usd": "0.39"
       }
     },
     {
@@ -7164,7 +7164,7 @@
       "edhrec_rank": 731,
       "properties": [],
       "prices": {
-        "usd": "10.44"
+        "usd": "10.64"
       }
     },
     {
@@ -7207,7 +7207,7 @@
       "edhrec_rank": 784,
       "properties": [],
       "prices": {
-        "usd": "2.07"
+        "usd": "2.02"
       }
     },
     {
@@ -7517,7 +7517,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "49.34"
+        "usd": "49.54"
       }
     },
     {
@@ -7774,7 +7774,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "7.77"
+        "usd": "7.93"
       }
     },
     {
@@ -7818,7 +7818,7 @@
       "edhrec_rank": 294,
       "properties": [],
       "prices": {
-        "usd": "0.54"
+        "usd": "0.55"
       }
     },
     {
@@ -7910,7 +7910,7 @@
         "battle-land"
       ],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.30"
       }
     },
     {
@@ -8004,7 +8004,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.74"
+        "usd": "0.71"
       }
     },
     {
@@ -8297,7 +8297,7 @@
         "check-land"
       ],
       "prices": {
-        "usd": "0.64"
+        "usd": "0.66"
       }
     },
     {
@@ -8339,7 +8339,7 @@
       "edhrec_rank": 4845,
       "properties": [],
       "prices": {
-        "usd": "0.44"
+        "usd": "0.46"
       }
     },
     {
@@ -8425,7 +8425,7 @@
       "edhrec_rank": 5919,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -8591,7 +8591,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.27"
       }
     },
     {
@@ -8686,7 +8686,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "9.03"
+        "usd": "8.97"
       }
     },
     {
@@ -8733,7 +8733,7 @@
         "fast-land"
       ],
       "prices": {
-        "usd": "1.36"
+        "usd": "1.33"
       }
     },
     {
@@ -8784,7 +8784,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -9118,7 +9118,7 @@
       "edhrec_rank": 5983,
       "properties": [],
       "prices": {
-        "usd": "0.65"
+        "usd": "0.67"
       }
     },
     {
@@ -9164,7 +9164,7 @@
         "check-land"
       ],
       "prices": {
-        "usd": "0.58"
+        "usd": "0.55"
       }
     },
     {
@@ -9270,7 +9270,7 @@
       "edhrec_rank": 8240,
       "properties": [],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.26"
       }
     },
     {
@@ -9397,7 +9397,7 @@
       "edhrec_rank": 1153,
       "properties": [],
       "prices": {
-        "usd": "3.09"
+        "usd": "3.11"
       }
     },
     {
@@ -9620,7 +9620,7 @@
       "edhrec_rank": 2872,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.24"
       }
     },
     {
@@ -9801,7 +9801,7 @@
       "edhrec_rank": 1682,
       "properties": [],
       "prices": {
-        "usd": "5.78"
+        "usd": "5.96"
       }
     },
     {
@@ -9938,7 +9938,7 @@
       "edhrec_rank": 10847,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.24"
       }
     },
     {
@@ -9987,7 +9987,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.26"
       }
     },
     {
@@ -10350,7 +10350,7 @@
       ],
       "edhrec_rank": 4434,
       "prices": {
-        "usd": "1.48",
+        "usd": "1.45",
         "usd_foil": "3.29",
         "usd_etched": null,
         "eur": "5.08",
@@ -10748,7 +10748,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.13"
+        "usd": "0.12"
       }
     },
     {
@@ -10782,7 +10782,7 @@
       ],
       "edhrec_rank": 13764,
       "prices": {
-        "usd": "0.15",
+        "usd": "0.16",
         "usd_foil": "0.29",
         "usd_etched": null,
         "eur": "0.16",
@@ -10889,7 +10889,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "1.68"
+        "usd": "1.67"
       }
     },
     {
@@ -10975,7 +10975,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.19"
       }
     },
     {
@@ -11206,7 +11206,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "3.74"
+        "usd": "3.63"
       }
     },
     {
@@ -11417,7 +11417,7 @@
       "edhrec_rank": 3255,
       "properties": [],
       "prices": {
-        "usd": "1.37"
+        "usd": "1.36"
       }
     },
     {
@@ -11716,7 +11716,7 @@
       "edhrec_rank": 450,
       "properties": [],
       "prices": {
-        "usd": "2.58"
+        "usd": "2.66"
       }
     },
     {
@@ -11805,7 +11805,7 @@
       "edhrec_rank": 9286,
       "properties": [],
       "prices": {
-        "usd": "0.67"
+        "usd": "0.68"
       }
     },
     {
@@ -11837,7 +11837,7 @@
       ],
       "edhrec_rank": 5606,
       "prices": {
-        "usd": "5.29",
+        "usd": "5.16",
         "usd_foil": "9.38",
         "usd_etched": null,
         "eur": "7.53",
@@ -12066,7 +12066,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "1.70"
+        "usd": "1.66"
       }
     },
     {
@@ -12158,7 +12158,7 @@
       "edhrec_rank": 9517,
       "properties": [],
       "prices": {
-        "usd": "0.54"
+        "usd": "0.55"
       }
     },
     {
@@ -12205,7 +12205,7 @@
       "edhrec_rank": 2403,
       "properties": [],
       "prices": {
-        "usd": "0.69"
+        "usd": "0.67"
       }
     },
     {
@@ -12342,7 +12342,7 @@
       "edhrec_rank": 6605,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.22"
       }
     },
     {
@@ -12616,7 +12616,7 @@
       "edhrec_rank": 12686,
       "properties": [],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.20"
       }
     },
     {
@@ -12756,7 +12756,7 @@
       "edhrec_rank": 2705,
       "properties": [],
       "prices": {
-        "usd": "0.49"
+        "usd": "0.52"
       }
     },
     {
@@ -12833,7 +12833,7 @@
       ],
       "edhrec_rank": 17821,
       "prices": {
-        "usd": "0.28",
+        "usd": "0.26",
         "usd_foil": "0.25",
         "usd_etched": null,
         "eur": "0.06",
@@ -12957,7 +12957,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.45"
+        "usd": "0.42"
       }
     },
     {
@@ -12990,7 +12990,7 @@
         "battle-land"
       ],
       "prices": {
-        "usd": "5.15"
+        "usd": "5.06"
       }
     },
     {
@@ -13033,7 +13033,7 @@
       "edhrec_rank": 3493,
       "properties": [],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.22"
       }
     },
     {
@@ -13077,7 +13077,7 @@
       "edhrec_rank": 10320,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.22"
       }
     },
     {
@@ -13164,7 +13164,7 @@
       "edhrec_rank": 369,
       "properties": [],
       "prices": {
-        "usd": "7.39"
+        "usd": "7.36"
       }
     },
     {
@@ -13253,7 +13253,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "8.94"
+        "usd": "9.03"
       }
     },
     {
@@ -13367,7 +13367,7 @@
       ],
       "edhrec_rank": 6308,
       "prices": {
-        "usd": "1.05",
+        "usd": "1.07",
         "usd_foil": "1.17",
         "usd_etched": null,
         "eur": "1.02",
@@ -13456,7 +13456,7 @@
       "edhrec_rank": 538,
       "properties": [],
       "prices": {
-        "usd": "3.58"
+        "usd": "3.46"
       }
     },
     {
@@ -13710,7 +13710,7 @@
       "edhrec_rank": 4115,
       "properties": [],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.28"
       }
     },
     {
@@ -13750,7 +13750,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.26"
       }
     },
     {
@@ -13880,7 +13880,7 @@
       "edhrec_rank": 3879,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.26"
       }
     },
     {
@@ -13923,7 +13923,7 @@
       "edhrec_rank": 824,
       "properties": [],
       "prices": {
-        "usd": "19.53"
+        "usd": "19.03"
       }
     },
     {
@@ -14295,7 +14295,7 @@
       ],
       "edhrec_rank": 12504,
       "prices": {
-        "usd": "1.10",
+        "usd": "1.23",
         "usd_foil": "1.80",
         "usd_etched": null,
         "eur": "0.47",
@@ -14372,7 +14372,7 @@
       "edhrec_rank": 197,
       "properties": [],
       "prices": {
-        "usd": "5.05"
+        "usd": "4.95"
       }
     },
     {
@@ -14459,7 +14459,7 @@
       "edhrec_rank": 788,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.33"
       }
     },
     {
@@ -14594,7 +14594,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.31"
       }
     },
     {
@@ -14786,7 +14786,7 @@
       "edhrec_rank": 501,
       "properties": [],
       "prices": {
-        "usd": "28.80"
+        "usd": "28.71"
       }
     },
     {
@@ -14866,7 +14866,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "4.82"
+        "usd": "4.92"
       }
     },
     {
@@ -14972,7 +14972,7 @@
       ],
       "edhrec_rank": 12358,
       "prices": {
-        "usd": "0.27",
+        "usd": "0.24",
         "usd_foil": "0.20",
         "usd_etched": null,
         "eur": "0.17",
@@ -15237,7 +15237,7 @@
       "edhrec_rank": 617,
       "properties": [],
       "prices": {
-        "usd": "10.26"
+        "usd": "10.11"
       }
     },
     {
@@ -15270,7 +15270,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.26"
       }
     },
     {
@@ -15297,7 +15297,7 @@
       ],
       "edhrec_rank": 15110,
       "prices": {
-        "usd": "0.30",
+        "usd": "0.31",
         "usd_foil": "2.83",
         "usd_etched": null,
         "eur": null,
@@ -15346,7 +15346,7 @@
       "edhrec_rank": 1601,
       "properties": [],
       "prices": {
-        "usd": "16.48"
+        "usd": "16.56"
       }
     },
     {
@@ -15534,7 +15534,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.20"
       }
     },
     {
@@ -15714,7 +15714,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.29"
       }
     },
     {
@@ -15793,7 +15793,7 @@
       ],
       "edhrec_rank": 14957,
       "prices": {
-        "usd": "0.16",
+        "usd": "0.19",
         "usd_foil": "0.47",
         "usd_etched": null,
         "eur": "0.14",
@@ -16012,7 +16012,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.16"
+        "usd": "0.17"
       }
     },
     {
@@ -16115,7 +16115,7 @@
       "edhrec_rank": 14986,
       "properties": [],
       "prices": {
-        "usd": "0.17"
+        "usd": "0.16"
       }
     },
     {
@@ -16279,7 +16279,7 @@
       "edhrec_rank": 953,
       "properties": [],
       "prices": {
-        "usd": "3.40"
+        "usd": "3.43"
       }
     },
     {
@@ -16554,7 +16554,7 @@
       "edhrec_rank": 345,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.32"
       }
     },
     {
@@ -16913,7 +16913,7 @@
       ],
       "edhrec_rank": 5575,
       "prices": {
-        "usd": "1.07",
+        "usd": "0.97",
         "usd_foil": "3.39",
         "usd_etched": null,
         "eur": "4.11",
@@ -16964,7 +16964,7 @@
       "edhrec_rank": 1021,
       "properties": [],
       "prices": {
-        "usd": "4.58"
+        "usd": "4.59"
       }
     },
     {
@@ -17005,7 +17005,7 @@
       "edhrec_rank": 446,
       "properties": [],
       "prices": {
-        "usd": "2.77"
+        "usd": "2.86"
       }
     },
     {
@@ -17052,7 +17052,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "63.18"
+        "usd": "63.61"
       }
     },
     {
@@ -17143,7 +17143,7 @@
       "edhrec_rank": 2505,
       "properties": [],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.25"
       }
     },
     {
@@ -17360,7 +17360,7 @@
       "edhrec_rank": 5092,
       "properties": [],
       "prices": {
-        "usd": "7.93"
+        "usd": "7.66"
       }
     },
     {
@@ -17459,7 +17459,7 @@
       "edhrec_rank": 2257,
       "properties": [],
       "prices": {
-        "usd": "17.80"
+        "usd": "17.88"
       }
     },
     {
@@ -17506,7 +17506,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.29"
       }
     },
     {
@@ -17624,7 +17624,7 @@
       "edhrec_rank": 1160,
       "properties": [],
       "prices": {
-        "usd": "6.03"
+        "usd": "6.04"
       }
     },
     {
@@ -17700,7 +17700,7 @@
       "edhrec_rank": 3027,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.26"
       }
     },
     {
@@ -17730,7 +17730,7 @@
       ],
       "edhrec_rank": 4964,
       "prices": {
-        "usd": "2.24",
+        "usd": "2.20",
         "usd_foil": "3.21",
         "usd_etched": null,
         "eur": "4.40",
@@ -17781,7 +17781,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.22"
       }
     },
     {
@@ -17828,7 +17828,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "4.93"
+        "usd": "4.98"
       }
     },
     {
@@ -17876,7 +17876,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.33"
       }
     },
     {
@@ -17921,7 +17921,7 @@
       "edhrec_rank": 596,
       "properties": [],
       "prices": {
-        "usd": "11.33"
+        "usd": "10.26"
       }
     },
     {
@@ -18056,7 +18056,7 @@
       ],
       "edhrec_rank": 11636,
       "prices": {
-        "usd": "0.21",
+        "usd": "0.20",
         "usd_foil": "0.31",
         "usd_etched": null,
         "eur": "0.13",
@@ -18212,7 +18212,7 @@
       "edhrec_rank": 5371,
       "properties": [],
       "prices": {
-        "usd": "0.18"
+        "usd": "0.17"
       }
     },
     {
@@ -18259,7 +18259,7 @@
       "edhrec_rank": 2343,
       "properties": [],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.32"
       }
     },
     {
@@ -18402,7 +18402,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "1.69"
+        "usd": "1.65"
       }
     },
     {
@@ -18447,7 +18447,7 @@
       "edhrec_rank": 5390,
       "properties": [],
       "prices": {
-        "usd": "0.18"
+        "usd": "0.20"
       }
     },
     {
@@ -18668,7 +18668,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.21"
       }
     },
     {
@@ -18729,7 +18729,7 @@
         "check-land"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.26"
       }
     },
     {
@@ -18866,7 +18866,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.72"
+        "usd": "0.68"
       }
     },
     {
@@ -18912,7 +18912,7 @@
       "edhrec_rank": 1830,
       "properties": [],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.33"
       }
     },
     {
@@ -19194,7 +19194,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.16"
+        "usd": "0.15"
       }
     },
     {
@@ -19286,7 +19286,7 @@
       "edhrec_rank": 4981,
       "properties": [],
       "prices": {
-        "usd": "0.16"
+        "usd": "0.15"
       }
     },
     {
@@ -19328,7 +19328,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "1.51"
+        "usd": "1.54"
       }
     },
     {
@@ -19375,7 +19375,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.35"
       }
     },
     {
@@ -19445,7 +19445,7 @@
       "edhrec_rank": 2188,
       "properties": [],
       "prices": {
-        "usd": "0.94"
+        "usd": "0.93"
       }
     },
     {
@@ -19579,7 +19579,7 @@
       ],
       "edhrec_rank": 4430,
       "prices": {
-        "usd": "2.33",
+        "usd": "2.13",
         "usd_foil": "4.46",
         "usd_etched": null,
         "eur": "1.11",
@@ -19629,7 +19629,7 @@
       "edhrec_rank": 448,
       "properties": [],
       "prices": {
-        "usd": "11.05"
+        "usd": "11.03"
       }
     },
     {
@@ -19831,7 +19831,7 @@
       "edhrec_rank": 3063,
       "properties": [],
       "prices": {
-        "usd": "20.55"
+        "usd": "20.43"
       }
     },
     {
@@ -19917,7 +19917,7 @@
       "edhrec_rank": 20692,
       "properties": [],
       "prices": {
-        "usd": "3.46"
+        "usd": "3.51"
       }
     },
     {
@@ -19960,7 +19960,7 @@
       "edhrec_rank": 9927,
       "properties": [],
       "prices": {
-        "usd": "14.96"
+        "usd": "14.98"
       }
     },
     {
@@ -20077,7 +20077,7 @@
       "edhrec_rank": 4373,
       "properties": [],
       "prices": {
-        "usd": "0.17"
+        "usd": "0.19"
       }
     },
     {
@@ -20210,7 +20210,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "3.98"
+        "usd": "3.99"
       }
     },
     {
@@ -20257,7 +20257,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.88"
+        "usd": "0.87"
       }
     },
     {
@@ -20388,7 +20388,7 @@
       "edhrec_rank": 8438,
       "properties": [],
       "prices": {
-        "usd": "1.33"
+        "usd": "1.28"
       }
     },
     {
@@ -20454,7 +20454,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.41"
+        "usd": "0.40"
       }
     },
     {
@@ -20544,7 +20544,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "13.15"
+        "usd": "13.17"
       }
     },
     {
@@ -20630,7 +20630,7 @@
       ],
       "edhrec_rank": 12858,
       "prices": {
-        "usd": "0.25",
+        "usd": "0.23",
         "usd_foil": "0.32",
         "usd_etched": null,
         "eur": "0.09",
@@ -20815,7 +20815,7 @@
       "edhrec_rank": 1172,
       "properties": [],
       "prices": {
-        "usd": "5.22"
+        "usd": "5.21"
       }
     },
     {
@@ -21097,7 +21097,7 @@
       ],
       "edhrec_rank": 5332,
       "prices": {
-        "usd": "1.97",
+        "usd": "1.96",
         "usd_foil": "3.77",
         "usd_etched": null,
         "eur": "5.33",
@@ -21551,7 +21551,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.42"
+        "usd": "0.41"
       }
     },
     {
@@ -21578,7 +21578,7 @@
       "keywords": [],
       "edhrec_rank": 5247,
       "prices": {
-        "usd": "0.20",
+        "usd": "0.22",
         "usd_foil": "0.31",
         "usd_etched": null,
         "eur": "0.06",
@@ -21716,7 +21716,7 @@
       "edhrec_rank": 1199,
       "properties": [],
       "prices": {
-        "usd": "16.50"
+        "usd": "16.95"
       }
     },
     {
@@ -21927,7 +21927,7 @@
       "edhrec_rank": 10769,
       "properties": [],
       "prices": {
-        "usd": "0.79"
+        "usd": "0.75"
       }
     },
     {
@@ -22016,7 +22016,7 @@
       "edhrec_rank": 672,
       "properties": [],
       "prices": {
-        "usd": "8.06"
+        "usd": "8.21"
       }
     },
     {
@@ -22090,7 +22090,7 @@
       "edhrec_rank": 609,
       "properties": [],
       "prices": {
-        "usd": "1.05"
+        "usd": "1.00"
       }
     },
     {
@@ -22216,7 +22216,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.48"
+        "usd": "0.47"
       }
     },
     {
@@ -22261,7 +22261,7 @@
       "edhrec_rank": 2264,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.22"
       }
     },
     {
@@ -22380,7 +22380,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.21"
       }
     },
     {
@@ -22534,7 +22534,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "11.12"
+        "usd": "11.16"
       }
     },
     {
@@ -22568,7 +22568,7 @@
       ],
       "edhrec_rank": 13507,
       "prices": {
-        "usd": "0.15",
+        "usd": "0.17",
         "usd_foil": "0.64",
         "usd_etched": null,
         "eur": "0.15",
@@ -22620,7 +22620,7 @@
       "edhrec_rank": 5105,
       "properties": [],
       "prices": {
-        "usd": "0.19"
+        "usd": "0.20"
       }
     },
     {
@@ -22753,7 +22753,7 @@
       "edhrec_rank": 264,
       "properties": [],
       "prices": {
-        "usd": "18.37"
+        "usd": "18.20"
       }
     },
     {
@@ -22996,7 +22996,7 @@
       "edhrec_rank": 1379,
       "properties": [],
       "prices": {
-        "usd": "1.98"
+        "usd": "2.05"
       }
     },
     {
@@ -23297,7 +23297,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.35"
+        "usd": "0.34"
       }
     },
     {
@@ -23350,7 +23350,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "17.03"
+        "usd": "16.95"
       }
     },
     {
@@ -23415,7 +23415,7 @@
       "edhrec_rank": 2056,
       "properties": [],
       "prices": {
-        "usd": "1.39"
+        "usd": "1.24"
       }
     },
     {
@@ -23653,7 +23653,7 @@
       "edhrec_rank": 10312,
       "properties": [],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.29"
       }
     },
     {
@@ -23769,7 +23769,7 @@
       "edhrec_rank": 2687,
       "properties": [],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.37"
       }
     },
     {
@@ -23924,7 +23924,7 @@
       "edhrec_rank": 209,
       "properties": [],
       "prices": {
-        "usd": "2.86"
+        "usd": "2.85"
       }
     },
     {
@@ -24057,7 +24057,7 @@
       "edhrec_rank": 6042,
       "properties": [],
       "prices": {
-        "usd": "1.54"
+        "usd": "1.51"
       }
     },
     {
@@ -24247,7 +24247,7 @@
       "edhrec_rank": 1644,
       "properties": [],
       "prices": {
-        "usd": "0.63"
+        "usd": "0.64"
       }
     },
     {
@@ -24377,7 +24377,7 @@
       "edhrec_rank": 418,
       "properties": [],
       "prices": {
-        "usd": "0.68"
+        "usd": "0.71"
       }
     },
     {
@@ -24429,7 +24429,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "16.31"
+        "usd": "16.67"
       }
     },
     {
@@ -24501,7 +24501,7 @@
       "edhrec_rank": 1790,
       "properties": [],
       "prices": {
-        "usd": "0.39"
+        "usd": "0.40"
       }
     },
     {
@@ -24618,7 +24618,7 @@
       "edhrec_rank": 1565,
       "properties": [],
       "prices": {
-        "usd": "0.52"
+        "usd": "0.53"
       }
     },
     {
@@ -24727,7 +24727,7 @@
       "edhrec_rank": 13437,
       "properties": [],
       "prices": {
-        "usd": "0.42"
+        "usd": "0.43"
       }
     },
     {
@@ -24819,7 +24819,7 @@
       ],
       "edhrec_rank": 15604,
       "prices": {
-        "usd": "0.15",
+        "usd": "0.14",
         "usd_foil": "0.43",
         "usd_etched": null,
         "eur": "0.15",
@@ -24989,7 +24989,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.19"
       }
     },
     {
@@ -25046,7 +25046,7 @@
       "edhrec_rank": 4661,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -25575,7 +25575,7 @@
       "edhrec_rank": 1248,
       "properties": [],
       "prices": {
-        "usd": "0.48"
+        "usd": "0.49"
       }
     },
     {
@@ -25682,7 +25682,7 @@
       "edhrec_rank": 4154,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.30"
       }
     },
     {
@@ -25761,7 +25761,7 @@
       "edhrec_rank": 1336,
       "properties": [],
       "prices": {
-        "usd": "2.01"
+        "usd": "1.97"
       }
     },
     {
@@ -25820,7 +25820,7 @@
       "edhrec_rank": 7605,
       "properties": [],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.27"
       }
     },
     {
@@ -26121,7 +26121,7 @@
       ],
       "edhrec_rank": 14575,
       "prices": {
-        "usd": "0.20",
+        "usd": "0.21",
         "usd_foil": "0.26",
         "usd_etched": null,
         "eur": "0.13",
@@ -26176,7 +26176,7 @@
       "edhrec_rank": 851,
       "properties": [],
       "prices": {
-        "usd": "2.89"
+        "usd": "2.87"
       }
     },
     {
@@ -26221,7 +26221,7 @@
       "edhrec_rank": 6862,
       "properties": [],
       "prices": {
-        "usd": "45.91"
+        "usd": "45.39"
       }
     },
     {
@@ -26283,7 +26283,7 @@
       "edhrec_rank": 17027,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.29"
       }
     },
     {
@@ -26465,7 +26465,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "7.29"
+        "usd": "7.42"
       }
     },
     {
@@ -26510,7 +26510,7 @@
       "edhrec_rank": 159,
       "properties": [],
       "prices": {
-        "usd": "11.23"
+        "usd": "11.33"
       }
     },
     {
@@ -26599,7 +26599,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "3.65"
+        "usd": "3.53"
       }
     },
     {
@@ -26638,7 +26638,7 @@
       "edhrec_rank": 1308,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -26860,7 +26860,7 @@
       "edhrec_rank": 232,
       "properties": [],
       "prices": {
-        "usd": "12.05"
+        "usd": "11.71"
       }
     },
     {
@@ -26907,7 +26907,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "37.54"
+        "usd": "38.01"
       }
     },
     {
@@ -26956,7 +26956,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.53"
+        "usd": "0.52"
       }
     },
     {
@@ -27168,7 +27168,7 @@
       "edhrec_rank": 3042,
       "properties": [],
       "prices": {
-        "usd": "1.38"
+        "usd": "1.37"
       }
     },
     {
@@ -27261,7 +27261,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.35"
+        "usd": "0.36"
       }
     },
     {
@@ -27336,7 +27336,7 @@
       "edhrec_rank": 2776,
       "properties": [],
       "prices": {
-        "usd": "0.17"
+        "usd": "0.19"
       }
     },
     {
@@ -27607,7 +27607,7 @@
       "edhrec_rank": 6928,
       "properties": [],
       "prices": {
-        "usd": "3.30"
+        "usd": "3.35"
       }
     },
     {
@@ -27655,7 +27655,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "15.75"
+        "usd": "15.86"
       }
     },
     {
@@ -27689,7 +27689,7 @@
       ],
       "edhrec_rank": 14163,
       "prices": {
-        "usd": "0.17",
+        "usd": "0.18",
         "usd_foil": "0.51",
         "usd_etched": null,
         "eur": "0.13",
@@ -27759,7 +27759,7 @@
       "edhrec_rank": 1168,
       "properties": [],
       "prices": {
-        "usd": "1.97"
+        "usd": "2.10"
       }
     },
     {
@@ -27928,7 +27928,7 @@
       "edhrec_rank": 426,
       "properties": [],
       "prices": {
-        "usd": "6.76"
+        "usd": "6.66"
       }
     },
     {
@@ -28034,7 +28034,7 @@
       "edhrec_rank": 4450,
       "properties": [],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.27"
       }
     },
     {
@@ -28185,7 +28185,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.82"
+        "usd": "0.81"
       }
     },
     {
@@ -28476,7 +28476,7 @@
         "check-land"
       ],
       "prices": {
-        "usd": "6.38"
+        "usd": "6.12"
       }
     },
     {
@@ -28523,7 +28523,7 @@
       "edhrec_rank": 1852,
       "properties": [],
       "prices": {
-        "usd": "0.57"
+        "usd": "0.50"
       }
     },
     {
@@ -28598,7 +28598,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.21"
       }
     },
     {
@@ -28815,7 +28815,7 @@
       "edhrec_rank": 2852,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.26"
       }
     },
     {
@@ -29003,7 +29003,7 @@
       "edhrec_rank": 145,
       "properties": [],
       "prices": {
-        "usd": "19.82"
+        "usd": "18.78"
       }
     },
     {
@@ -29296,7 +29296,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "1.54"
+        "usd": "1.55"
       }
     },
     {
@@ -29339,7 +29339,7 @@
       "edhrec_rank": 3068,
       "properties": [],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.35"
       }
     },
     {
@@ -29365,7 +29365,7 @@
         "choose-type-shock-land"
       ],
       "prices": {
-        "usd": "7.89"
+        "usd": "7.93"
       }
     },
     {
@@ -29425,7 +29425,7 @@
       "edhrec_rank": 1371,
       "properties": [],
       "prices": {
-        "usd": "0.57"
+        "usd": "0.56"
       }
     },
     {
@@ -29594,7 +29594,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "6.07"
+        "usd": "6.14"
       }
     },
     {
@@ -29772,7 +29772,7 @@
       "edhrec_rank": 176,
       "properties": [],
       "prices": {
-        "usd": "1.50"
+        "usd": "1.26"
       }
     },
     {
@@ -29994,7 +29994,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.30"
       }
     },
     {
@@ -30109,7 +30109,7 @@
       "edhrec_rank": 8555,
       "properties": [],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.21"
       }
     },
     {
@@ -30281,7 +30281,7 @@
       "edhrec_rank": 9389,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.26"
       }
     },
     {
@@ -30316,7 +30316,7 @@
       ],
       "edhrec_rank": 12883,
       "prices": {
-        "usd": "1.06",
+        "usd": "1.18",
         "usd_foil": "1.76",
         "usd_etched": null,
         "eur": "1.83",
@@ -30372,7 +30372,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.22"
       }
     },
     {
@@ -30590,7 +30590,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.25"
       }
     },
     {
@@ -30617,7 +30617,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.37"
+        "usd": "0.35"
       }
     },
     {
@@ -30754,7 +30754,7 @@
       "edhrec_rank": 163,
       "properties": [],
       "prices": {
-        "usd": "48.48"
+        "usd": "48.27"
       }
     },
     {
@@ -30797,7 +30797,7 @@
       "edhrec_rank": 3050,
       "properties": [],
       "prices": {
-        "usd": "0.66"
+        "usd": "0.63"
       }
     },
     {
@@ -30916,7 +30916,7 @@
       "edhrec_rank": 1777,
       "properties": [],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.32"
       }
     },
     {
@@ -30992,7 +30992,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.24"
       }
     },
     {
@@ -31025,7 +31025,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.18"
+        "usd": "0.19"
       }
     },
     {
@@ -31066,7 +31066,7 @@
       "edhrec_rank": 6181,
       "properties": [],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.27"
       }
     },
     {
@@ -31136,7 +31136,7 @@
       "edhrec_rank": 2272,
       "properties": [],
       "prices": {
-        "usd": "0.93"
+        "usd": "0.92"
       }
     },
     {
@@ -31231,7 +31231,7 @@
       "edhrec_rank": 383,
       "properties": [],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.24"
       }
     },
     {
@@ -31308,7 +31308,7 @@
       ],
       "edhrec_rank": 22605,
       "prices": {
-        "usd": "0.20",
+        "usd": "0.24",
         "usd_foil": "0.29",
         "usd_etched": null,
         "eur": "0.05",
@@ -31362,7 +31362,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -31410,7 +31410,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.15"
+        "usd": "0.16"
       }
     },
     {
@@ -31490,7 +31490,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "1.26"
+        "usd": "1.19"
       }
     },
     {
@@ -31534,7 +31534,7 @@
       "edhrec_rank": 90,
       "properties": [],
       "prices": {
-        "usd": "33.80"
+        "usd": "34.26"
       }
     },
     {
@@ -31579,7 +31579,7 @@
       "edhrec_rank": 741,
       "properties": [],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.30"
       }
     },
     {
@@ -31626,7 +31626,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "2.08"
+        "usd": "1.98"
       }
     },
     {
@@ -31801,7 +31801,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.15"
+        "usd": "0.16"
       }
     },
     {
@@ -32098,7 +32098,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.20"
+        "usd": "0.19"
       }
     },
     {
@@ -32464,7 +32464,7 @@
       "edhrec_rank": 536,
       "properties": [],
       "prices": {
-        "usd": "1.44"
+        "usd": "1.38"
       }
     },
     {
@@ -32506,7 +32506,7 @@
       "edhrec_rank": 12672,
       "properties": [],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.29"
       }
     },
     {
@@ -32599,7 +32599,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "9.96"
+        "usd": "9.93"
       }
     },
     {
@@ -32737,7 +32737,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "5.14"
+        "usd": "5.13"
       }
     },
     {
@@ -32867,7 +32867,7 @@
       "edhrec_rank": 4267,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.26"
       }
     },
     {
@@ -32961,7 +32961,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.35"
       }
     },
     {
@@ -33053,7 +33053,7 @@
         "battle-land"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.31"
       }
     },
     {
@@ -33188,7 +33188,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "32.95"
+        "usd": "34.08"
       }
     },
     {
@@ -33350,7 +33350,7 @@
       ],
       "edhrec_rank": 15545,
       "prices": {
-        "usd": "0.52",
+        "usd": "0.51",
         "usd_foil": "1.71",
         "usd_etched": null,
         "eur": "0.02",
@@ -33392,7 +33392,7 @@
       ],
       "edhrec_rank": 22599,
       "prices": {
-        "usd": "0.23",
+        "usd": "0.21",
         "usd_foil": "0.23",
         "usd_etched": null,
         "eur": "0.09",
@@ -33707,7 +33707,7 @@
       "edhrec_rank": 1580,
       "properties": [],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.21"
       }
     },
     {
@@ -33806,7 +33806,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "15.23"
+        "usd": "14.83"
       }
     },
     {
@@ -33934,7 +33934,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "6.20"
+        "usd": "6.12"
       }
     },
     {
@@ -33981,7 +33981,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.33"
       }
     },
     {
@@ -34205,7 +34205,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "13.28"
+        "usd": "13.35"
       }
     },
     {
@@ -34257,7 +34257,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "17.23"
+        "usd": "17.19"
       }
     },
     {
@@ -34422,7 +34422,7 @@
       "edhrec_rank": 1058,
       "properties": [],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.28"
       }
     },
     {
@@ -34544,7 +34544,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.32"
       }
     },
     {
@@ -34647,7 +34647,7 @@
       "edhrec_rank": 152,
       "properties": [],
       "prices": {
-        "usd": "45.89"
+        "usd": "45.45"
       }
     },
     {
@@ -34692,7 +34692,7 @@
       "edhrec_rank": 150,
       "properties": [],
       "prices": {
-        "usd": "5.23"
+        "usd": "5.17"
       }
     },
     {
@@ -34733,7 +34733,7 @@
       "edhrec_rank": 10,
       "properties": [],
       "prices": {
-        "usd": "4.19"
+        "usd": "4.20"
       }
     },
     {
@@ -34993,7 +34993,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.99"
+        "usd": "0.97"
       }
     },
     {
@@ -35039,7 +35039,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.48"
+        "usd": "0.47"
       }
     },
     {
@@ -35085,7 +35085,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.34"
       }
     },
     {
@@ -35133,7 +35133,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "1.82"
+        "usd": "1.77"
       }
     },
     {
@@ -35317,7 +35317,7 @@
         "man-land"
       ],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.35"
       }
     },
     {
@@ -35390,7 +35390,7 @@
       "edhrec_rank": 777,
       "properties": [],
       "prices": {
-        "usd": "1.23"
+        "usd": "1.50"
       }
     },
     {
@@ -35527,7 +35527,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.42"
+        "usd": "0.43"
       }
     },
     {
@@ -35604,7 +35604,7 @@
       ],
       "edhrec_rank": 17871,
       "prices": {
-        "usd": "0.22",
+        "usd": "0.20",
         "usd_foil": "0.28",
         "usd_etched": null,
         "eur": "0.08",
@@ -35743,7 +35743,7 @@
       "edhrec_rank": 1037,
       "properties": [],
       "prices": {
-        "usd": "1.19"
+        "usd": "1.18"
       }
     },
     {
@@ -35787,7 +35787,7 @@
       "edhrec_rank": 28285,
       "properties": [],
       "prices": {
-        "usd": "0.92"
+        "usd": "0.91"
       }
     },
     {
@@ -35900,7 +35900,7 @@
       "edhrec_rank": 881,
       "properties": [],
       "prices": {
-        "usd": "5.42"
+        "usd": "5.40"
       }
     },
     {
@@ -35945,7 +35945,7 @@
       "edhrec_rank": 802,
       "properties": [],
       "prices": {
-        "usd": "13.58"
+        "usd": "13.60"
       }
     },
     {
@@ -36115,7 +36115,7 @@
       "edhrec_rank": 6390,
       "properties": [],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.39"
       }
     },
     {
@@ -36162,7 +36162,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "1.76"
+        "usd": "1.78"
       }
     },
     {
@@ -36259,7 +36259,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "0.62"
+        "usd": "0.64"
       }
     },
     {
@@ -36332,7 +36332,7 @@
       ],
       "edhrec_rank": 7237,
       "prices": {
-        "usd": "0.99",
+        "usd": "0.98",
         "usd_foil": "6.70",
         "usd_etched": null,
         "eur": "0.50",
@@ -36374,7 +36374,7 @@
       ],
       "edhrec_rank": 22353,
       "prices": {
-        "usd": "0.25",
+        "usd": "0.26",
         "usd_foil": "0.24",
         "usd_etched": null,
         "eur": "0.10",
@@ -36726,7 +36726,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.30"
       }
     },
     {
@@ -36994,7 +36994,7 @@
       "edhrec_rank": 1254,
       "properties": [],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.27"
       }
     },
     {
@@ -37170,7 +37170,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "1.64"
+        "usd": "1.70"
       }
     },
     {
@@ -37301,7 +37301,7 @@
       "edhrec_rank": 3776,
       "properties": [],
       "prices": {
-        "usd": "7.48"
+        "usd": "7.57"
       }
     },
     {
@@ -37431,7 +37431,7 @@
       "edhrec_rank": 521,
       "properties": [],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -37515,7 +37515,7 @@
       "edhrec_rank": 5611,
       "properties": [],
       "prices": {
-        "usd": "7.97"
+        "usd": "7.62"
       }
     },
     {
@@ -37598,7 +37598,7 @@
       "edhrec_rank": 18277,
       "properties": [],
       "prices": {
-        "usd": "0.71"
+        "usd": "0.69"
       }
     },
     {
@@ -38083,7 +38083,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.36"
+        "usd": "0.37"
       }
     },
     {
@@ -38164,7 +38164,7 @@
         "battle-land"
       ],
       "prices": {
-        "usd": "0.62"
+        "usd": "0.48"
       }
     },
     {
@@ -38385,7 +38385,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.41"
       }
     },
     {
@@ -38455,7 +38455,7 @@
       "edhrec_rank": 663,
       "properties": [],
       "prices": {
-        "usd": "34.59"
+        "usd": "34.58"
       }
     },
     {
@@ -38541,7 +38541,7 @@
       "edhrec_rank": 162,
       "properties": [],
       "prices": {
-        "usd": "18.06"
+        "usd": "17.95"
       }
     },
     {
@@ -38626,7 +38626,7 @@
       "edhrec_rank": 26635,
       "properties": [],
       "prices": {
-        "usd": "8.26"
+        "usd": "8.06"
       }
     },
     {
@@ -38807,7 +38807,7 @@
       "edhrec_rank": 300,
       "properties": [],
       "prices": {
-        "usd": "1.10"
+        "usd": "1.09"
       }
     },
     {
@@ -38854,7 +38854,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.30"
+        "usd": "0.29"
       }
     },
     {
@@ -38899,7 +38899,7 @@
       "edhrec_rank": 5281,
       "properties": [],
       "prices": {
-        "usd": "3.44"
+        "usd": "3.46"
       }
     },
     {
@@ -39047,7 +39047,7 @@
       "edhrec_rank": 15118,
       "properties": [],
       "prices": {
-        "usd": "0.37"
+        "usd": "0.38"
       }
     },
     {
@@ -39074,7 +39074,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "1.96"
+        "usd": "1.67"
       }
     },
     {
@@ -39169,7 +39169,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.37"
+        "usd": "0.36"
       }
     },
     {
@@ -39376,7 +39376,7 @@
         "bounce-land"
       ],
       "prices": {
-        "usd": "0.59"
+        "usd": "0.58"
       }
     },
     {
@@ -39460,7 +39460,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.68"
+        "usd": "0.70"
       }
     },
     {
@@ -39493,7 +39493,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.26"
       }
     },
     {
@@ -39629,7 +39629,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "11.05"
+        "usd": "11.08"
       }
     },
     {
@@ -39769,7 +39769,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.20"
       }
     },
     {
@@ -39885,7 +39885,7 @@
       "edhrec_rank": 1443,
       "properties": [],
       "prices": {
-        "usd": "6.90"
+        "usd": "6.77"
       }
     },
     {
@@ -40109,7 +40109,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.19"
+        "usd": "0.18"
       }
     },
     {
@@ -40153,7 +40153,7 @@
       "edhrec_rank": 364,
       "properties": [],
       "prices": {
-        "usd": "7.89"
+        "usd": "7.72"
       }
     },
     {
@@ -40200,7 +40200,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.17"
+        "usd": "0.15"
       }
     },
     {
@@ -40382,7 +40382,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "3.19"
+        "usd": "3.24"
       }
     },
     {
@@ -40425,7 +40425,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.27"
       }
     },
     {
@@ -40468,7 +40468,7 @@
       "edhrec_rank": 2609,
       "properties": [],
       "prices": {
-        "usd": "5.20"
+        "usd": "5.27"
       }
     },
     {
@@ -40636,7 +40636,7 @@
       ],
       "edhrec_rank": 11473,
       "prices": {
-        "usd": "0.81",
+        "usd": "0.80",
         "usd_foil": null,
         "usd_etched": null,
         "eur": "1.26",
@@ -40731,7 +40731,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "3.93"
+        "usd": "3.86"
       }
     },
     {
@@ -40848,7 +40848,7 @@
       "edhrec_rank": 1189,
       "properties": [],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.31"
       }
     },
     {
@@ -40989,7 +40989,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "0.18"
+        "usd": "0.19"
       }
     },
     {
@@ -41092,7 +41092,7 @@
       "edhrec_rank": 167,
       "properties": [],
       "prices": {
-        "usd": "8.12"
+        "usd": "8.38"
       }
     },
     {
@@ -41322,7 +41322,7 @@
       "edhrec_rank": 10293,
       "properties": [],
       "prices": {
-        "usd": "0.20"
+        "usd": "0.21"
       }
     },
     {
@@ -41532,7 +41532,7 @@
       "edhrec_rank": 3201,
       "properties": [],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.31"
       }
     },
     {
@@ -41576,7 +41576,7 @@
       "edhrec_rank": 1286,
       "properties": [],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.33"
       }
     },
     {
@@ -41685,7 +41685,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "11.16"
+        "usd": "11.03"
       }
     },
     {
@@ -42111,7 +42111,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.34"
       }
     },
     {
@@ -42246,7 +42246,7 @@
       "edhrec_rank": 974,
       "properties": [],
       "prices": {
-        "usd": "2.85"
+        "usd": "2.88"
       }
     },
     {
@@ -42539,7 +42539,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "14.04"
+        "usd": "13.90"
       }
     },
     {
@@ -42577,7 +42577,7 @@
       ],
       "edhrec_rank": 23591,
       "prices": {
-        "usd": "0.16",
+        "usd": "0.14",
         "usd_foil": "0.26",
         "usd_etched": null,
         "eur": "0.15",
@@ -42718,7 +42718,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.20"
       }
     },
     {
@@ -42763,7 +42763,7 @@
       "edhrec_rank": 168,
       "properties": [],
       "prices": {
-        "usd": "9.05"
+        "usd": "9.06"
       }
     },
     {
@@ -42833,7 +42833,7 @@
       "edhrec_rank": 3024,
       "properties": [],
       "prices": {
-        "usd": "0.36"
+        "usd": "0.38"
       }
     },
     {
@@ -43122,7 +43122,7 @@
       "edhrec_rank": 1176,
       "properties": [],
       "prices": {
-        "usd": "1.94"
+        "usd": "2.00"
       }
     },
     {
@@ -43196,7 +43196,7 @@
       ],
       "edhrec_rank": 11801,
       "prices": {
-        "usd": "8.08",
+        "usd": "8.13",
         "usd_foil": null,
         "usd_etched": null,
         "eur": null,
@@ -43377,7 +43377,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "14.98"
+        "usd": "14.36"
       }
     },
     {
@@ -43502,7 +43502,7 @@
       ],
       "edhrec_rank": 14924,
       "prices": {
-        "usd": "0.14",
+        "usd": "0.15",
         "usd_foil": "0.50",
         "usd_etched": null,
         "eur": "0.15",
@@ -43694,7 +43694,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "3.23"
+        "usd": "3.16"
       }
     },
     {
@@ -43739,7 +43739,7 @@
       "edhrec_rank": 8916,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.28"
       }
     },
     {
@@ -43814,7 +43814,7 @@
       "edhrec_rank": 2052,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.33"
       }
     },
     {
@@ -43966,7 +43966,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.23"
       }
     },
     {
@@ -44122,7 +44122,7 @@
       ],
       "edhrec_rank": 20648,
       "prices": {
-        "usd": "0.20",
+        "usd": "0.23",
         "usd_foil": "0.31",
         "usd_etched": null,
         "eur": "0.15",
@@ -44158,7 +44158,7 @@
       ],
       "edhrec_rank": 12843,
       "prices": {
-        "usd": "0.29",
+        "usd": "0.30",
         "usd_foil": "0.23",
         "usd_etched": null,
         "eur": "0.08",
@@ -44242,7 +44242,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.25"
       }
     },
     {
@@ -44382,7 +44382,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.29"
       }
     },
     {
@@ -44462,7 +44462,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.23"
       }
     },
     {
@@ -44509,7 +44509,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "3.88"
+        "usd": "3.94"
       }
     },
     {
@@ -44554,7 +44554,7 @@
       "edhrec_rank": 752,
       "properties": [],
       "prices": {
-        "usd": "10.30"
+        "usd": "10.54"
       }
     },
     {
@@ -44624,7 +44624,7 @@
       "edhrec_rank": 691,
       "properties": [],
       "prices": {
-        "usd": "0.97"
+        "usd": "0.94"
       }
     },
     {
@@ -44671,7 +44671,7 @@
         "slow-land"
       ],
       "prices": {
-        "usd": "3.42"
+        "usd": "3.44"
       }
     },
     {
@@ -44894,7 +44894,7 @@
       "edhrec_rank": 4710,
       "properties": [],
       "prices": {
-        "usd": "0.96"
+        "usd": "0.94"
       }
     },
     {
@@ -44942,7 +44942,7 @@
         "filter-land"
       ],
       "prices": {
-        "usd": "10.51"
+        "usd": "10.28"
       }
     },
     {
@@ -44987,7 +44987,7 @@
       "edhrec_rank": 1813,
       "properties": [],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.27"
       }
     },
     {
@@ -45090,7 +45090,7 @@
       "edhrec_rank": 3287,
       "properties": [],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.35"
       }
     },
     {
@@ -45224,7 +45224,7 @@
       "edhrec_rank": 7720,
       "properties": [],
       "prices": {
-        "usd": "0.23"
+        "usd": "0.24"
       }
     },
     {
@@ -45359,7 +45359,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.43"
+        "usd": "0.42"
       }
     },
     {
@@ -45402,7 +45402,7 @@
       "edhrec_rank": 1663,
       "properties": [],
       "prices": {
-        "usd": "6.54"
+        "usd": "6.13"
       }
     },
     {
@@ -45529,7 +45529,7 @@
       "edhrec_rank": 1047,
       "properties": [],
       "prices": {
-        "usd": "5.63"
+        "usd": "5.60"
       }
     },
     {
@@ -45711,7 +45711,7 @@
       "edhrec_rank": 544,
       "properties": [],
       "prices": {
-        "usd": "3.43"
+        "usd": "3.49"
       }
     },
     {
@@ -45894,7 +45894,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "42.08"
+        "usd": "42.17"
       }
     },
     {
@@ -45966,7 +45966,7 @@
       "edhrec_rank": 3277,
       "properties": [],
       "prices": {
-        "usd": "0.39"
+        "usd": "0.38"
       }
     },
     {
@@ -46058,7 +46058,7 @@
       "edhrec_rank": 3332,
       "properties": [],
       "prices": {
-        "usd": "0.27"
+        "usd": "0.25"
       }
     },
     {
@@ -46182,7 +46182,7 @@
         "gain-land"
       ],
       "prices": {
-        "usd": "0.16"
+        "usd": "0.15"
       }
     },
     {
@@ -46223,7 +46223,7 @@
       "edhrec_rank": 4289,
       "properties": [],
       "prices": {
-        "usd": "0.34"
+        "usd": "0.33"
       }
     },
     {
@@ -46357,7 +46357,7 @@
         "shock-land"
       ],
       "prices": {
-        "usd": "12.24"
+        "usd": "12.01"
       }
     },
     {
@@ -46403,7 +46403,7 @@
       "edhrec_rank": 573,
       "properties": [],
       "prices": {
-        "usd": "0.32"
+        "usd": "0.31"
       }
     },
     {
@@ -46449,7 +46449,7 @@
       "edhrec_rank": 381,
       "properties": [],
       "prices": {
-        "usd": "0.40"
+        "usd": "0.39"
       }
     },
     {
@@ -46631,7 +46631,7 @@
       "edhrec_rank": 485,
       "properties": [],
       "prices": {
-        "usd": "0.28"
+        "usd": "0.29"
       }
     },
     {
@@ -47325,7 +47325,7 @@
         "gate"
       ],
       "prices": {
-        "usd": "10.68"
+        "usd": "10.54"
       }
     },
     {
@@ -47474,7 +47474,7 @@
       "edhrec_rank": 3181,
       "properties": [],
       "prices": {
-        "usd": "0.29"
+        "usd": "0.27"
       }
     },
     {
@@ -47499,7 +47499,7 @@
       ],
       "edhrec_rank": 10576,
       "prices": {
-        "usd": "0.32",
+        "usd": "0.30",
         "usd_foil": null,
         "usd_etched": null,
         "eur": "1.96",
@@ -47633,7 +47633,7 @@
       ],
       "edhrec_rank": 6444,
       "prices": {
-        "usd": "0.61",
+        "usd": "0.49",
         "usd_foil": "0.68",
         "usd_etched": null,
         "eur": "0.48",
@@ -47680,7 +47680,7 @@
       "edhrec_rank": 13814,
       "properties": [],
       "prices": {
-        "usd": "0.21"
+        "usd": "0.22"
       }
     },
     {
@@ -47728,7 +47728,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.87"
+        "usd": "0.83"
       }
     },
     {
@@ -47838,7 +47838,7 @@
       "edhrec_rank": 1212,
       "properties": [],
       "prices": {
-        "usd": "2.56"
+        "usd": "2.46"
       }
     },
     {
@@ -47883,7 +47883,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.23"
       }
     },
     {
@@ -47955,7 +47955,7 @@
       ],
       "edhrec_rank": 10931,
       "prices": {
-        "usd": "3.53",
+        "usd": "3.62",
         "usd_foil": "2.12",
         "usd_etched": null,
         "eur": "0.06",
@@ -48014,7 +48014,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "7.49"
+        "usd": "7.41"
       }
     },
     {
@@ -48049,7 +48049,7 @@
       ],
       "edhrec_rank": 9427,
       "prices": {
-        "usd": "0.48",
+        "usd": "0.46",
         "usd_foil": "2.64",
         "usd_etched": null,
         "eur": "1.09",
@@ -48138,7 +48138,7 @@
       "edhrec_rank": 585,
       "properties": [],
       "prices": {
-        "usd": "0.81"
+        "usd": "0.78"
       }
     },
     {
@@ -48185,7 +48185,7 @@
       "edhrec_rank": 4633,
       "properties": [],
       "prices": {
-        "usd": "0.24"
+        "usd": "0.23"
       }
     },
     {
@@ -48230,7 +48230,7 @@
       "edhrec_rank": 718,
       "properties": [],
       "prices": {
-        "usd": "5.39"
+        "usd": "5.51"
       }
     },
     {
@@ -48423,7 +48423,7 @@
       "edhrec_rank": 182,
       "properties": [],
       "prices": {
-        "usd": "31.37"
+        "usd": "30.51"
       }
     },
     {
@@ -48808,7 +48808,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "16.22"
+        "usd": "15.81"
       }
     },
     {
@@ -49198,7 +49198,7 @@
       "edhrec_rank": 5362,
       "properties": [],
       "prices": {
-        "usd": "2.75"
+        "usd": "2.76"
       }
     },
     {
@@ -49239,7 +49239,7 @@
       "edhrec_rank": 1771,
       "properties": [],
       "prices": {
-        "usd": "0.36"
+        "usd": "0.35"
       }
     },
     {
@@ -49415,7 +49415,7 @@
       "edhrec_rank": 155,
       "properties": [],
       "prices": {
-        "usd": "12.42"
+        "usd": "12.28"
       }
     },
     {
@@ -49445,7 +49445,7 @@
       ],
       "edhrec_rank": 5821,
       "prices": {
-        "usd": "0.80",
+        "usd": "0.82",
         "usd_foil": "3.12",
         "usd_etched": null,
         "eur": "5.16",
@@ -49764,7 +49764,7 @@
       ],
       "edhrec_rank": 14979,
       "prices": {
-        "usd": "0.18",
+        "usd": "0.19",
         "usd_foil": "0.42",
         "usd_etched": null,
         "eur": "0.13",
@@ -49817,7 +49817,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.25"
+        "usd": "0.24"
       }
     },
     {
@@ -49876,7 +49876,7 @@
       "edhrec_rank": 459,
       "properties": [],
       "prices": {
-        "usd": "1.98"
+        "usd": "1.93"
       }
     },
     {
@@ -50093,7 +50093,7 @@
       "edhrec_rank": 4903,
       "properties": [],
       "prices": {
-        "usd": "0.31"
+        "usd": "0.32"
       }
     },
     {
@@ -50328,7 +50328,7 @@
       ],
       "edhrec_rank": 4611,
       "prices": {
-        "usd": "2.33",
+        "usd": "2.40",
         "usd_foil": null,
         "usd_etched": null,
         "eur": "3.29",
@@ -50366,7 +50366,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "9.58"
+        "usd": "9.49"
       }
     },
     {
@@ -50397,7 +50397,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "11.18"
+        "usd": "11.09"
       }
     },
     {
@@ -50431,7 +50431,7 @@
       ],
       "edhrec_rank": 4221,
       "prices": {
-        "usd": "2.60",
+        "usd": "2.61",
         "usd_foil": null,
         "usd_etched": null,
         "eur": "3.28",
@@ -50469,7 +50469,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "7.12"
+        "usd": "7.25"
       }
     },
     {
@@ -50500,7 +50500,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "8.27"
+        "usd": "8.37"
       }
     },
     {
@@ -50534,7 +50534,7 @@
       ],
       "edhrec_rank": 4200,
       "prices": {
-        "usd": "3.04",
+        "usd": "3.07",
         "usd_foil": null,
         "usd_etched": null,
         "eur": "3.91",
@@ -50572,7 +50572,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "7.02"
+        "usd": "7.00"
       }
     },
     {
@@ -50854,7 +50854,7 @@
       "edhrec_rank": 1194,
       "properties": [],
       "prices": {
-        "usd": "2.24"
+        "usd": "2.04"
       }
     },
     {
@@ -50896,7 +50896,7 @@
       "edhrec_rank": 2711,
       "properties": [],
       "prices": {
-        "usd": "11.59"
+        "usd": "11.47"
       }
     },
     {
@@ -51003,7 +51003,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.37"
       }
     },
     {
@@ -51143,7 +51143,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "15.84"
+        "usd": "15.92"
       }
     },
     {
@@ -51183,7 +51183,7 @@
       "edhrec_rank": 7071,
       "properties": [],
       "prices": {
-        "usd": "0.45"
+        "usd": "0.46"
       }
     },
     {
@@ -51231,7 +51231,7 @@
         "surveil-land"
       ],
       "prices": {
-        "usd": "14.65"
+        "usd": "14.47"
       }
     },
     {
@@ -51278,7 +51278,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "27.94"
+        "usd": "28.22"
       }
     },
     {
@@ -51369,7 +51369,7 @@
       "edhrec_rank": 177,
       "properties": [],
       "prices": {
-        "usd": "6.44"
+        "usd": "6.61"
       }
     },
     {
@@ -51447,7 +51447,7 @@
       ],
       "edhrec_rank": 18291,
       "prices": {
-        "usd": "0.25",
+        "usd": "0.20",
         "usd_foil": "0.35",
         "usd_etched": null,
         "eur": "0.13",
@@ -51729,7 +51729,7 @@
       "is_basic": false,
       "properties": [],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.39"
       }
     },
     {
@@ -51901,7 +51901,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "2.23"
+        "usd": "2.24"
       }
     },
     {
@@ -52156,7 +52156,7 @@
       "edhrec_rank": 116,
       "properties": [],
       "prices": {
-        "usd": "41.47"
+        "usd": "41.07"
       }
     },
     {
@@ -52313,7 +52313,7 @@
       "edhrec_rank": 1143,
       "properties": [],
       "prices": {
-        "usd": "19.05"
+        "usd": "19.09"
       }
     },
     {
@@ -52472,7 +52472,7 @@
       "edhrec_rank": 1881,
       "properties": [],
       "prices": {
-        "usd": "0.40"
+        "usd": "0.41"
       }
     },
     {
@@ -52542,7 +52542,7 @@
       "edhrec_rank": 6472,
       "properties": [],
       "prices": {
-        "usd": "0.22"
+        "usd": "0.21"
       }
     },
     {
@@ -52587,7 +52587,7 @@
       "edhrec_rank": 169,
       "properties": [],
       "prices": {
-        "usd": "13.85"
+        "usd": "13.66"
       }
     },
     {
@@ -52764,7 +52764,7 @@
       "edhrec_rank": 4985,
       "properties": [],
       "prices": {
-        "usd": "0.19"
+        "usd": "0.20"
       }
     },
     {
@@ -52958,7 +52958,7 @@
         "fetch-land"
       ],
       "prices": {
-        "usd": "0.26"
+        "usd": "0.25"
       }
     },
     {
@@ -52992,7 +52992,7 @@
       ],
       "edhrec_rank": 14622,
       "prices": {
-        "usd": "0.17",
+        "usd": "0.18",
         "usd_foil": "0.65",
         "usd_etched": null,
         "eur": "0.16",
@@ -53031,7 +53031,7 @@
       ],
       "edhrec_rank": 6787,
       "prices": {
-        "usd": "0.23",
+        "usd": "0.20",
         "usd_foil": "0.38",
         "usd_etched": null,
         "eur": "0.18",
@@ -53240,7 +53240,7 @@
         "command-tower-style"
       ],
       "prices": {
-        "usd": "0.83"
+        "usd": "0.87"
       }
     },
     {
@@ -53537,7 +53537,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.56"
+        "usd": "0.55"
       }
     },
     {
@@ -53724,7 +53724,7 @@
       ],
       "edhrec_rank": 17519,
       "prices": {
-        "usd": "0.27",
+        "usd": "0.25",
         "usd_foil": "0.27",
         "usd_etched": null,
         "eur": "0.09",
@@ -53947,7 +53947,7 @@
       "edhrec_rank": 1234,
       "properties": [],
       "prices": {
-        "usd": "43.89"
+        "usd": "44.05"
       }
     },
     {
@@ -53992,7 +53992,7 @@
       "edhrec_rank": 890,
       "properties": [],
       "prices": {
-        "usd": "7.71"
+        "usd": "7.44"
       }
     },
     {
@@ -54086,7 +54086,7 @@
         "horizon-land"
       ],
       "prices": {
-        "usd": "1.47"
+        "usd": "1.45"
       }
     },
     {
@@ -54159,7 +54159,7 @@
       "edhrec_rank": 1414,
       "properties": [],
       "prices": {
-        "usd": "0.54"
+        "usd": "0.55"
       }
     },
     {
@@ -54354,7 +54354,7 @@
       "edhrec_rank": 1529,
       "properties": [],
       "prices": {
-        "usd": "3.01"
+        "usd": "2.97"
       }
     },
     {
@@ -54491,7 +54491,7 @@
       "edhrec_rank": 963,
       "properties": [],
       "prices": {
-        "usd": "5.65"
+        "usd": "5.75"
       }
     },
     {
@@ -54788,7 +54788,7 @@
       "edhrec_rank": 2458,
       "properties": [],
       "prices": {
-        "usd": "9.82"
+        "usd": "9.86"
       }
     },
     {
@@ -54860,7 +54860,7 @@
       "edhrec_rank": 287,
       "properties": [],
       "prices": {
-        "usd": "5.17"
+        "usd": "4.79"
       }
     },
     {
@@ -54943,7 +54943,7 @@
       "edhrec_rank": 850,
       "properties": [],
       "prices": {
-        "usd": "0.80"
+        "usd": "0.78"
       }
     },
     {
@@ -55218,7 +55218,7 @@
         "check-land"
       ],
       "prices": {
-        "usd": "1.35"
+        "usd": "1.27"
       }
     },
     {
@@ -55265,7 +55265,7 @@
         "snow"
       ],
       "prices": {
-        "usd": "0.38"
+        "usd": "0.36"
       }
     },
     {
@@ -55363,7 +55363,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "12.91"
+        "usd": "12.95"
       }
     },
     {
@@ -55410,7 +55410,7 @@
         "pain-land"
       ],
       "prices": {
-        "usd": "25.84"
+        "usd": "25.45"
       }
     },
     {
@@ -55453,7 +55453,7 @@
       "edhrec_rank": 3748,
       "properties": [],
       "prices": {
-        "usd": "79.68"
+        "usd": "79.59"
       }
     },
     {
@@ -55494,7 +55494,7 @@
       "edhrec_rank": 81,
       "properties": [],
       "prices": {
-        "usd": "13.23"
+        "usd": "13.21"
       }
     },
     {
@@ -55546,7 +55546,7 @@
         "cycling-land"
       ],
       "prices": {
-        "usd": "21.10"
+        "usd": "21.14"
       }
     },
     {
@@ -55625,7 +55625,7 @@
       "edhrec_rank": 3782,
       "properties": [],
       "prices": {
-        "usd": "0.45"
+        "usd": "0.47"
       }
     },
     {
@@ -55668,7 +55668,7 @@
       "edhrec_rank": 2491,
       "properties": [],
       "prices": {
-        "usd": "0.33"
+        "usd": "0.32"
       }
     },
     {
